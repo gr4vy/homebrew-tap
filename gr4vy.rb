@@ -5,21 +5,21 @@
 class Gr4vy < Formula
   desc "The Gr4vy command-line interface"
   homepage "https://github.com/gr4vy/gr4vy-cli"
-  version "1.63.0"
+  version "1.64.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_darwin_amd64.tar.gz"
-      sha256 "a35933a54a755ee0d226243ff04106914b5b4c17b6d479191e00b4fc082b7052"
+      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_darwin_amd64.tar.gz"
+      sha256 "e0d7494a875f3b243d84ed60ea2bc3b42dd3fbc93e97b18f0c6da401d6a49eaa"
 
       define_method(:install) do
         bin.install "gr4vy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_darwin_arm64.tar.gz"
-      sha256 "983ff71f883fb49137b5cab04a97a397c4a80efc441c10ce7ce89cf587bc6ec9"
+      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_darwin_arm64.tar.gz"
+      sha256 "edb48ab5290cabc0171d09f799fad670d3bcb4400fa16a459a467f58435d3d0b"
 
       define_method(:install) do
         bin.install "gr4vy"
@@ -29,15 +29,15 @@ class Gr4vy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_linux_amd64.tar.gz"
-      sha256 "55fc91af7b730c311c80eef705284a5cb677892e5058965ab2b2dcb3eacca06e"
+      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_linux_amd64.tar.gz"
+      sha256 "fe4f7c82a6c7e83d18b5e6ecb9ce5586de6058d53b2f360a57c5362b51497100"
       define_method(:install) do
         bin.install "gr4vy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.63.0/gr4vy_1.63.0_linux_arm64.tar.gz"
-      sha256 "e15b15598e154cf401ccb7bcdec07a8fe74a6119c3650cfc7c19a11a580b18f7"
+      url "https://github.com/gr4vy/gr4vy-cli/releases/download/v1.64.0/gr4vy_1.64.0_linux_arm64.tar.gz"
+      sha256 "a92dd31c2d59b2aaa6d069cffbc5948a07014186b1b60703412131ee744f6e63"
       define_method(:install) do
         bin.install "gr4vy"
       end
